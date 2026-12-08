@@ -1,0 +1,8 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Bag and Bank
+## Notes: Move the combined bag and view your last saved personal bank.
+## Version: 0.1.4
+## SavedVariablesPerCharacter: BagAndBankDB
+
+BagAndBank.lua
